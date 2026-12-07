@@ -1,6 +1,13 @@
 import {
-    getLoginInfo, getCharacterBindInfo, doSignIn, getSignLog, getSignInRewardList, getSignInReward,
-    createPostComment, createDynamic, deleteDynamic,
+    getLoginInfo,
+    getCharacterBindInfo,
+    doSignIn,
+    getSignLog,
+    getSignInRewardList,
+    getSignInReward,
+    createPostComment,
+    createDynamic,
+    deleteDynamic,
 } from './api.ts';
 import logger from './logger.ts';
 
